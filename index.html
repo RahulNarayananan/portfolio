@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rahul Narayanan | Data analyst and data engineer</title>
+<meta name="description" content="Portfolio of Rahul Narayanan: MSc Business Analytics student at NUS, Data and AI Business Analyst Intern at Changi Airport Group.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--accent:#C6F432}
+
+body{margin:0;background:#0b0d0c}html{scroll-behavior:smooth}
+a{color:#ecede8}a:hover{color:var(--accent)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@property --n{syntax:'<integer>';inherits:false;initial-value:0}
+.count{counter-reset:n var(--n)}.count::after{content:counter(n)}
+.stk{position:sticky}
+.ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:wheel 10s infinite}
+@keyframes wheel{0%{opacity:0;transform:scale(1.08) rotate(1.5deg)}8%,45%{opacity:1;transform:scale(1) rotate(0)}55%,100%{opacity:0;transform:scale(.96) rotate(-1.5deg)}}
+@media (prefers-reduced-motion:reduce){.ph{animation:none}.ph:first-child{opacity:1}}
+@keyframes rise{from{opacity:0;transform:translateY(70px)}}
+@keyframes grow{from{transform:scaleX(0)}}
+@keyframes num{from{--n:0}}
+@keyframes drift{to{letter-spacing:.12em;opacity:.12;transform:translateY(-140px) scale(.94)}}
+@keyframes slide{to{transform:translateX(-50%)}}
+@keyframes fade{to{opacity:0;transform:translateY(40px)}}
+.mq{animation:slide 38s linear infinite}
+@supports (animation-timeline:view()){
+.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+.ct{animation:num linear both;animation-timeline:view();animation-range:entry 10% cover 40%}
+.bar{transform-origin:left;animation:grow linear both;animation-timeline:scroll(root)}
+.drift{animation:drift linear both;animation-timeline:scroll(root);animation-range:0 760px}
+.cue{animation:fade linear both;animation-timeline:scroll(root);animation-range:0 240px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+</style>
+</head>
+<body>
+<div style="background: #0b0d0c; color: #ecede8; font-family: 'Space Grotesk', system-ui, sans-serif; min-height: 100%; overflow-x: clip">
+
+<div class="bar" aria-hidden="true" style="position: fixed; top: 0; left: 0; right: 0; height: 3px; background: var(--accent); z-index: 20"></div>
+
+<header style="position: sticky; top: 0; z-index: 10; background: rgba(11,13,12,0.82); backdrop-filter: blur(10px); border-bottom: 1px solid #1d211e">
+<nav aria-label="Primary" style="max-width: 1200px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<a href="#top" style="font-weight: 700; font-size: 20px; text-decoration: none; letter-spacing: -0.02em">RN<span style="color: var(--accent)">.</span></a>
+<div style="display: flex; flex-wrap: wrap; gap: 28px; font-family: 'JetBrains Mono', monospace; font-size: 13px; text-transform: uppercase; letter-spacing: 0.08em">
+<a href="#about" style="text-decoration: none">About</a>
+<a href="#work" style="text-decoration: none">Experience</a>
+<a href="#projects" style="text-decoration: none">Projects</a>
+<a href="#contact" style="text-decoration: none">Contact</a>
+</div>
+</nav>
+</header>
+
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 120px 32px 80px; min-height: 640px; display: flex; flex-direction: column; justify-content: center; gap: 32px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 14px; color: var(--accent); letter-spacing: 0.06em">MSc Business Analytics · National University of Singapore</p>
+<h1 class="drift" style="margin: 0; font-size: clamp(64px, 13vw, 184px); line-height: 0.86; letter-spacing: -0.05em; font-weight: 700">Rahul<br>Narayanan</h1>
+<p style="margin: 0; max-width: 680px; font-size: 22px; line-height: 1.45; color: #c9ccc4">I turn messy operational data into pipelines, models and decisions. Open to data analyst, data engineer, AI engineer and business analyst roles.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href="#projects" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; border-radius: 999px; background: var(--accent); color: #0b0d0c; font-weight: 700; text-decoration: none">See projects</a>
+<a href="mailto:rahul.narayanan@u.nus.edu" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; border-radius: 999px; border: 1px solid #3a403b; text-decoration: none">Email me</a>
+</div>
+<p class="cue" style="margin: 24px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9ba19a; letter-spacing: 0.2em">SCROLL ↓</p>
+</section>
+
+<div aria-label="Skills" style="border-top: 1px solid #1d211e; border-bottom: 1px solid #1d211e; overflow: hidden; padding: 22px 0">
+<div class="mq" style="display: flex; gap: 48px; width: max-content; font-size: 28px; font-weight: 500; white-space: nowrap; color: #c9ccc4">
+<span>LLM / GenAI</span><span style="color: var(--accent)">✦</span><span>RAG</span><span style="color: var(--accent)">✦</span><span>Multi-Agent Systems</span><span style="color: var(--accent)">✦</span><span>LangChain</span><span style="color: var(--accent)">✦</span><span>XGBoost</span><span style="color: var(--accent)">✦</span><span>SHAP</span><span style="color: var(--accent)">✦</span><span>BigQuery</span><span style="color: var(--accent)">✦</span><span>SQL</span><span style="color: var(--accent)">✦</span><span>Tableau</span><span style="color: var(--accent)">✦</span><span>Power Automate</span><span style="color: var(--accent)">✦</span>
+<span aria-hidden="true">LLM / GenAI</span><span aria-hidden="true" style="color: var(--accent)">✦</span><span aria-hidden="true">RAG</span><span aria-hidden="true" style="color: var(--accent)">✦</span><span aria-hidden="true">Multi-Agent Systems</span><span aria-hidden="true" style="color: var(--accent)">✦</span><span aria-hidden="true">LangChain</span><span aria-hidden="true" style="color: var(--accent)">✦</span><span aria-hidden="true">XGBoost</span><span aria-hidden="true" style="color: var(--accent)">✦</span><span aria-hidden="true">SHAP</span><span aria-hidden="true" style="color: var(--accent)">✦</span><span aria-hidden="true">BigQuery</span><span aria-hidden="true" style="color: var(--accent)">✦</span><span aria-hidden="true">SQL</span><span aria-hidden="true" style="color: var(--accent)">✦</span><span aria-hidden="true">Tableau</span><span aria-hidden="true" style="color: var(--accent)">✦</span><span aria-hidden="true">Power Automate</span><span aria-hidden="true" style="color: var(--accent)">✦</span>
+</div>
+</div>
+
+<section id="about" style="max-width: 1200px; margin: 0 auto; padding: 140px 32px 100px; display: flex; flex-wrap: wrap; gap: 56px">
+<div class="rv" style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent); letter-spacing: 0.1em">01 / ABOUT</p>
+<div role="group" aria-label="Photos" class="wheel" style="position: relative; aspect-ratio: 4 / 5; max-width: 340px; width: 100%; border-radius: 18px; overflow: hidden; border: 1px solid #262b27; background: #121513"><img class="ph" src="img/photo1.jpg" alt="Presenting a solution at an NUS case competition" style="animation-delay: 0s; object-position: 75% 60%"><img class="ph" src="img/photo2.jpg" alt="At the NUS Business Analytics Centre Symposium 2025" style="animation-delay: 5s; object-position: 50% 50%"></div>
+</div>
+<div style="flex: 2 1 520px; display: flex; flex-direction: column; gap: 28px">
+<p class="rv" style="margin: 0; font-size: 28px; line-height: 1.4; color: #e6e8e3; max-width: 760px">I am an MSc Business Analytics student at the National University of Singapore, building on a Computer Science foundation to solve business problems with a technical, data-driven approach.</p>
+<p class="rv" style="margin: 0; font-size: 22px; line-height: 1.55; color: #c9ccc4; max-width: 760px">My project work covers natural language processing, computer vision, vision-language models, machine learning and dashboarding. I enjoy taking a problem from raw data to a working model or a clear dashboard.</p>
+<p class="rv" style="margin: 0; font-size: 22px; line-height: 1.55; color: #c9ccc4; max-width: 760px">I am looking for Business Analyst, Data Engineer or Data Analyst roles, and I am always glad to connect with others in the field.</p>
+</div>
+</section>
+
+<section id="work" style="max-width: 1200px; margin: 0 auto; padding: 100px 32px; display: flex; flex-direction: column; gap: 48px">
+<div class="rv" style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent); letter-spacing: 0.1em">02 / EXPERIENCE</p>
+<h2 style="margin: 0; font-size: clamp(40px, 6vw, 76px); line-height: 1; letter-spacing: -0.03em">Changi Airport Group</h2>
+<p style="margin: 0; font-size: 20px; color: #c9ccc4">Data and AI Business Analyst Intern · <span style="font-family: 'JetBrains Mono', monospace; font-size: 15px; color: #9ba19a">May 2026 – Oct 2026</span></p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<div class="rv" style="border-top: 2px solid var(--accent); padding-top: 18px; display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 72px; font-weight: 700; line-height: 1; letter-spacing: -0.04em"><span class="count ct" style="--n: 66" aria-hidden="true"></span><span class="sr">66</span>%</p>
+<p style="margin: 0; color: #9ba19a">less processing time for found-item reports, via an AI/ML-powered Lost &amp; Found workflow</p>
+</div>
+<div class="rv" style="border-top: 2px solid var(--accent); padding-top: 18px; display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 72px; font-weight: 700; line-height: 1; letter-spacing: -0.04em"><span class="count ct" style="--n: 84" aria-hidden="true"></span><span class="sr">84</span>%</p>
+<p style="margin: 0; color: #9ba19a">accuracy for a multimodal object-detection PoC I validated with engineering</p>
+</div>
+<div class="rv" style="border-top: 2px solid var(--accent); padding-top: 18px; display: flex; flex-direction: column; gap: 8px">
+<p style="margin: 0; font-size: 50px; font-weight: 700; line-height: 1.2; letter-spacing: -0.04em">2k–10k</p>
+<p style="margin: 0; color: #9ba19a">Lost &amp; Found items logged monthly across terminals, analysed with hypothesis testing</p>
+</div>
+</div>
+<p class="rv" style="margin: 0; max-width: 820px; font-size: 18px; line-height: 1.6; color: #c9ccc4">Defined business requirements and led stakeholder management across operations and engineering, standardising all reports and meeting every defined KPI.</p>
+</section>
+
+<section id="projects" style="max-width: 1200px; margin: 0 auto; padding: 100px 32px 40px">
+<div class="rv" style="display: flex; flex-direction: column; gap: 14px; margin-bottom: 48px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent); letter-spacing: 0.1em">03 / PROJECTS</p>
+<h2 style="margin: 0; font-size: clamp(40px, 6vw, 76px); line-height: 1; letter-spacing: -0.03em">What I've built</h2>
+</div>
+
+<article class="stk" style="top: 96px; margin-bottom: 40px; background: #121513; border: 1px solid #262b27; border-radius: 26px; padding: 36px; display: flex; flex-wrap: wrap; gap: 36px; box-shadow: 0 -20px 60px rgba(0,0,0,0.5)">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9ba19a">Data engineer, data analyst</p>
+<h3 style="margin: 0; font-size: 44px; letter-spacing: -0.03em">Order Flow</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #c9ccc4">An end-to-end, event-driven ELT pipeline and Medallion data warehouse built on real-time change data capture.</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<p style="margin: 0"><span style="display: block; font-size: 32px; font-weight: 700; color: var(--accent)">2.5M+</span><span style="color: #9ba19a; font-size: 14px">CDC events, zero data loss</span></p>
+<p style="margin: 0"><span style="display: block; font-size: 32px; font-weight: 700; color: var(--accent)">41/41</span><span style="color: #9ba19a; font-size: 14px">data quality tests passed</span></p>
+<p style="margin: 0"><span style="display: block; font-size: 32px; font-weight: 700; color: var(--accent)">&lt;850ms</span><span style="color: #9ba19a; font-size: 14px">analytical query latency</span></p>
+</div>
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9ba19a">Kafka · Debezium · dbt Core · Dagster · PostgreSQL</p>
+</div>
+</article>
+
+<article class="stk" style="top: 120px; margin-bottom: 40px; background: #161a17; border: 1px solid #262b27; border-radius: 26px; padding: 36px; display: flex; flex-wrap: wrap; gap: 36px; box-shadow: 0 -20px 60px rgba(0,0,0,0.5)">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9ba19a">Data analyst, AI engineer</p>
+<h3 style="margin: 0; font-size: 44px; letter-spacing: -0.03em">Customer Churn Prediction</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #c9ccc4">A retention strategy for 7,000+ users: an XGBoost and EBM pipeline with cost-sensitive thresholds and SHAP explanations for stakeholders.</p>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px">
+<p style="margin: 0"><span style="display: block; font-size: 32px; font-weight: 700; color: var(--accent)">29%</span><span style="color: #9ba19a; font-size: 14px">lower projected churn costs</span></p>
+<p style="margin: 0"><span style="display: block; font-size: 32px; font-weight: 700; color: var(--accent)">95%</span><span style="color: #9ba19a; font-size: 14px">recall on at-risk customers</span></p>
+<p style="margin: 0"><span style="display: block; font-size: 32px; font-weight: 700; color: var(--accent)">0.841</span><span style="color: #9ba19a; font-size: 14px">AUC</span></p>
+<p style="margin: 0"><span style="display: block; font-size: 32px; font-weight: 700; color: var(--accent)">10:1</span><span style="color: #9ba19a; font-size: 14px">cost-sensitive threshold</span></p>
+</div>
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9ba19a">Python · XGBoost · SHAP · EBM</p>
+</div>
+</article>
+
+<article class="stk" style="top: 144px; margin-bottom: 40px; background: #1a1e1b; border: 1px solid #262b27; border-radius: 26px; padding: 36px; display: flex; flex-wrap: wrap; gap: 36px; box-shadow: 0 -20px 60px rgba(0,0,0,0.5)">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9ba19a">AI engineer</p>
+<h3 style="margin: 0; font-size: 44px; letter-spacing: -0.03em">FinAgent</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #c9ccc4">A privacy-first financial assistant that automates bookkeeping and bill-splitting, turning unstructured text and receipts into structured, visual spending insights.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #c9ccc4">Runs a fully local AI pipeline: Llama 3.1 for NLP and Llama 3.2-Vision for OCR, with custom expense-distribution logic.</p>
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9ba19a">Python · Ollama · Streamlit · Supabase</p>
+</div>
+</article>
+<article class="stk" style="top: 168px; margin-bottom: 40px; background: #1d221e; border: 1px solid #262b27; border-radius: 26px; padding: 36px; display: flex; flex-wrap: wrap; gap: 36px; box-shadow: 0 -20px 60px rgba(0,0,0,0.5)">
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 18px">
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9ba19a">Business analyst</p>
+<h3 style="margin: 0; font-size: 44px; letter-spacing: -0.03em">Meeting agenda automation</h3>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #c9ccc4">A Power Automate agenda workflow built at Changi Airport Group, currently in pilot.</p>
+<p style="margin: 0; font-size: 72px; font-weight: 700; line-height: 1; letter-spacing: -0.04em; color: #c9ccc4">50%</p>
+<p style="margin: 0; color: #9ba19a">targeted cut in meeting duration</p>
+<p style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: #9ba19a">Power Automate</p>
+</div>
+</article>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 100px 32px; display: flex; flex-direction: column; gap: 40px">
+<p class="rv" style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent); letter-spacing: 0.1em">04 / SKILLS &amp; HIGHLIGHTS</p>
+<div class="rv" style="display: flex; flex-direction: column; border-bottom: 1px solid #1d211e">
+<div style="display: grid; grid-template-columns: minmax(180px, 260px) 1fr; gap: 20px 40px; padding: 26px 0; border-top: 1px solid #1d211e; align-items: start"><h3 style="margin: 0; font-size: 20px">AI and machine learning</h3><div style="display: flex; flex-wrap: wrap; gap: 10px"><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">LLM and GenAI use cases</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">RAG</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">Multi-agent systems</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">LangChain</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">XGBoost</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">SHAP</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">LLM evaluation</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">OpenCV</span></div></div>
+<div style="display: grid; grid-template-columns: minmax(180px, 260px) 1fr; gap: 20px 40px; padding: 26px 0; border-top: 1px solid #1d211e; align-items: start"><h3 style="margin: 0; font-size: 20px">Cloud and data</h3><div style="display: flex; flex-wrap: wrap; gap: 10px"><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">Google Cloud Platform</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">BigQuery</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">SQL</span></div></div>
+<div style="display: grid; grid-template-columns: minmax(180px, 260px) 1fr; gap: 20px 40px; padding: 26px 0; border-top: 1px solid #1d211e; align-items: start"><h3 style="margin: 0; font-size: 20px">Business and AI operations</h3><div style="display: flex; flex-wrap: wrap; gap: 10px"><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">Requirements gathering</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">UAT</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">Business process mapping</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">Stakeholder management</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">KPI tracking</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">Process improvement</span></div></div>
+<div style="display: grid; grid-template-columns: minmax(180px, 260px) 1fr; gap: 20px 40px; padding: 26px 0; border-top: 1px solid #1d211e; align-items: start"><h3 style="margin: 0; font-size: 20px">Tools</h3><div style="display: flex; flex-wrap: wrap; gap: 10px"><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">Python</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">Power Automate</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">Tableau</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">Microsoft Excel</span><span style="padding: 8px 14px; border-radius: 999px; border: 1px solid #2c322d; background: #121513; color: #e6e8e3; font-size: 15px; white-space: nowrap">Git and GitHub</span></div></div>
+</div>
+<div class="rv" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px">
+<div style="border: 1px solid #262b27; border-radius: 18px; padding: 24px"><p style="margin: 0 0 8px; font-size: 20px; font-weight: 700">Certified</p><p style="margin: 0; color: #9ba19a">Machine Learning Specialization, DeepLearning.AI (Coursera)</p></div>
+<div style="border: 1px solid #262b27; border-radius: 18px; padding: 24px"><p style="margin: 0 0 8px; font-size: 20px; font-weight: 700">Tech-Club lead</p><p style="margin: 0; color: #9ba19a">Ran two large-scale events, including taking one fully online during COVID-19 and drawing participants from across India</p></div>
+</div>
+</section>
+
+<section id="contact" style="border-top: 1px solid #1d211e; padding: 140px 32px 60px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 36px">
+<p class="rv" style="margin: 0; font-family: 'JetBrains Mono', monospace; font-size: 13px; color: var(--accent); letter-spacing: 0.1em">05 / CONTACT</p>
+<h2 class="rv" style="margin: 0; font-size: clamp(48px, 9vw, 128px); line-height: 0.92; letter-spacing: -0.05em">Let's build<br>something.</h2>
+<a class="rv" href="mailto:rahul.narayanan@u.nus.edu" style="font-size: clamp(22px, 3vw, 36px); font-weight: 500; text-decoration-color: var(--accent); text-underline-offset: 8px">rahul.narayanan@u.nus.edu</a>
+<div class="rv" style="display: flex; flex-wrap: wrap; gap: 14px">
+<a href="https://www.linkedin.com/in/rahulnarayananan" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; border: 1px solid #3a403b; text-decoration: none">LinkedIn ↗</a>
+<a href="https://github.com/RahulNarayananan" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; border: 1px solid #3a403b; text-decoration: none">GitHub ↗</a>
+<a href="https://drive.google.com/file/d/1P0oaz7INY7WEh_CAcDVVCv2uGwbzVVf2/view?usp=sharing" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 24px; border-radius: 999px; border: 1px solid #3a403b; text-decoration: none">View resume</a>
+</div>
+<p style="margin: 80px 0 0; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #9ba19a">© Rahul Narayanan</p>
+</div>
+</section>
+</div>
+
+</body>
+</html>
